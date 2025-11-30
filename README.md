@@ -19,4 +19,6 @@ A Python script can automate data processing by reading raw information from an 
 
 *OUTPUT*
 
-<img width="1201" height="571" alt="Image" src="https://github.com/user-attachments/assets/7759463d-b92d-4b12-9bd2-5225a1c535a5" />
+<img width="237" height="243" alt="Image" src="https://github.com/user-attachments/assets/a59f0dde-0a74-4fe5-aefa-49f721207bf7" />
+
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/8a7f8fda-e76d-45c1-a251-711e54c12ddf" />
